@@ -6,8 +6,9 @@ Resources for job hunting, interview preparation, and career development in tech
 
 | Repository | Difficulty | Description |
 |----------|------------|-------------|
-| [SimplifyJobs - New Grad Positions](https://github.com/SimplifyJobs/New-Grad-Positions) | `[All Levels]` | Daily-updated collection of new graduate software engineering and ML positions with application links |
 | [Free Certifications](https://github.com/cloudcommunity/Free-Certifications) | `[All Levels]` | Curated list of free professional certifications in cloud, security, development, and IT |
+| [Hanzilla Jobs - Canada Data/ML](https://jobs.hanzilla.co/categories/data-ml/) | `[All Levels]` | Daily-updated Canadian student and new-grad data, AI, and ML jobs across internships and junior roles |
+| [SimplifyJobs - New Grad Positions](https://github.com/SimplifyJobs/New-Grad-Positions) | `[All Levels]` | Daily-updated collection of new graduate software engineering and ML positions with application links |
 
 ## Interview Preparation
 
